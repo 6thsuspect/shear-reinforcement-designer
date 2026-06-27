@@ -1,0 +1,6 @@
+{
+  "name": "Shear Reinforcement Designer",
+  "description": "Automated design and detailing tool for concrete beam and column shear reinforcement as per IS 456, IRC:112, and IRS Concrete Bridge Code with detailed calculation sheets and AI code review.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
